@@ -1,0 +1,7 @@
+{
+  "name": "LingoVisual - AI Word Cards",
+  "description": "A sophisticated AI-powered vocabulary learning app that uses Gemini to generate visual mnemonics, Chinese translations, and high-quality audio for every word.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
